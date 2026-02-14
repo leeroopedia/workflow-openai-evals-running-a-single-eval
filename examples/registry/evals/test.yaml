@@ -1,0 +1,16 @@
+# Example eval registry entries
+#
+# Each top-level key is an eval name that can be passed to run_eval.py.
+# The "id" field creates an alias that points to the concrete spec.
+# The concrete spec has "class" (Python class path) and eval arguments.
+
+# Alias: "test-match" resolves to "test-match.dev.match-v1"
+test-match:
+  id: test-match.dev.match-v1
+
+# Concrete spec for the test-match eval
+test-match.dev.match-v1:
+  class: src.evaluation.match_eval.Match
+  args:
+    samples_jsonl: examples/data/test_match.jsonl
+    max_tokens: 50

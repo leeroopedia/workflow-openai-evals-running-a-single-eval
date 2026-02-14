@@ -1,0 +1,5 @@
+{"input": [{"role": "system", "content": "Answer with just the number."}, {"role": "user", "content": "What is 2 + 2?"}], "ideal": "4"}
+{"input": [{"role": "system", "content": "Answer with just the number."}, {"role": "user", "content": "What is 3 + 5?"}], "ideal": "8"}
+{"input": [{"role": "system", "content": "Answer with just the number."}, {"role": "user", "content": "What is 10 - 7?"}], "ideal": "3"}
+{"input": [{"role": "system", "content": "Answer with just the capital city name only."}, {"role": "user", "content": "What is the capital of France?"}], "ideal": "Paris"}
+{"input": [{"role": "system", "content": "Answer with just the capital city name only."}, {"role": "user", "content": "What is the capital of Japan?"}], "ideal": "Tokyo"}

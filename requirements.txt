@@ -1,0 +1,6 @@
+openai>=1.0.0
+pyyaml>=6.0
+pydantic>=2.0
+tqdm>=4.60
+numpy>=1.24
+blobfile>=2.0

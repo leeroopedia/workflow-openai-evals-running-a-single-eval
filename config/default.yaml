@@ -1,0 +1,39 @@
+# Default configuration for running a single eval
+#
+# This file defines the default parameters used by the run_eval.py script.
+# Override any value via CLI flags or by creating a custom config file.
+
+# Completion function settings
+completion_fn:
+  # Model name or registered completion function key
+  # Examples: "gpt-3.5-turbo", "gpt-4", "gpt-4o-mini"
+  name: "gpt-3.5-turbo"
+
+# Eval settings
+eval:
+  # Registered eval name from the OpenAI Evals registry
+  # Format: <eval_name> or <eval_name>.<split>.<variant>
+  # Examples: "test-match", "arithmetic.dev.match-v1"
+  name: "test-match"
+
+# Execution settings
+execution:
+  # Maximum number of samples to evaluate (null = all samples)
+  max_samples: null
+  # Random seed for reproducible shuffling
+  seed: 20220722
+  # Number of parallel threads for evaluation
+  threads: 10
+  # Run without making API calls
+  dry_run: false
+
+# Recording settings
+recording:
+  # Output directory for JSONL log files
+  log_dir: "/tmp/evallogs"
+  # Custom record path (null = auto-generated)
+  record_path: null
+
+# Additional parameters
+extra_eval_params: {}
+completion_args: {}
